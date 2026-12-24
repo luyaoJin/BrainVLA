@@ -1,0 +1,5999 @@
+{
+  "seed": 7,
+  "source": "data/train_neural_rlds_dataset",
+  "method": "shuffle sorted session names with random.Random(7); first ceil(20%) sessions validate",
+  "train_sessions": [
+    "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+    "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+    "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+    "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+    "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+    "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+    "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+    "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+    "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+    "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5"
+  ],
+  "validation_sessions": [
+    "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+    "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+    "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5"
+  ],
+  "train_episode_count": 777,
+  "validation_episode_count": 216,
+  "session_episode_counts": {
+    "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5": 43,
+    "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5": 48,
+    "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5": 81,
+    "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5": 90,
+    "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5": 50,
+    "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5": 80,
+    "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5": 89,
+    "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5": 89,
+    "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5": 92,
+    "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5": 86,
+    "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5": 83,
+    "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5": 76,
+    "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5": 86
+  },
+  "episodes": [
+    {
+      "index": 0,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0094_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 1,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0308_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 2,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0053_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 3,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0348_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 4,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0731_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 5,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0287_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 6,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1085_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 7,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0280_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 8,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0810_Release",
+      "partition": "train"
+    },
+    {
+      "index": 9,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0762_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 10,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0473_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 11,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0239_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 12,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0914_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 13,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0979_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 14,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0085_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 15,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0204_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 16,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1124_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 17,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0291_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 18,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0060_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 19,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0187_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 20,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0217_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 21,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0079_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 22,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0273_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 23,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0467_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 24,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0639_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 25,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0059_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 26,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0686_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 27,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0527_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 28,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0476_Release",
+      "partition": "train"
+    },
+    {
+      "index": 29,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0298_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 30,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0012_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 31,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0878_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 32,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0928_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 33,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0047_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 34,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0505_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 35,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0488_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 36,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0395_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 37,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0431_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 38,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0897_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 39,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0723_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 40,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1089_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 41,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0057_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 42,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0875_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 43,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0573_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 44,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0521_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 45,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0100_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 46,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0545_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 47,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0032_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 48,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0407_Release",
+      "partition": "train"
+    },
+    {
+      "index": 49,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0620_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 50,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0708_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 51,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0008_Release",
+      "partition": "train"
+    },
+    {
+      "index": 52,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0174_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 53,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1104_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 54,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0397_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 55,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0933_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 56,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0606_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 57,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0286_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 58,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0840_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 59,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0647_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 60,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0555_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 61,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0674_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 62,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1060_Release",
+      "partition": "train"
+    },
+    {
+      "index": 63,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0932_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 64,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0535_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 65,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0345_Release",
+      "partition": "train"
+    },
+    {
+      "index": 66,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0855_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 67,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1108_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 68,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0733_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 69,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0553_Release",
+      "partition": "train"
+    },
+    {
+      "index": 70,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0048_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 71,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0960_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 72,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1032_Release",
+      "partition": "train"
+    },
+    {
+      "index": 73,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0701_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 74,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1037_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 75,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0114_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 76,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0773_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 77,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0414_Release",
+      "partition": "train"
+    },
+    {
+      "index": 78,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0200_Release",
+      "partition": "train"
+    },
+    {
+      "index": 79,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0803_Release",
+      "partition": "train"
+    },
+    {
+      "index": 80,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0755_Release",
+      "partition": "train"
+    },
+    {
+      "index": 81,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0112_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 82,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0860_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 83,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0365_Release",
+      "partition": "train"
+    },
+    {
+      "index": 84,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0238_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 85,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0981_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 86,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0988_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 87,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0836_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 88,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0052_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 89,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0800_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 90,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0675_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 91,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0509_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 92,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0596_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 93,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0515_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 94,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0574_Release",
+      "partition": "train"
+    },
+    {
+      "index": 95,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0166_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 96,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0453_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 97,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1123_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 98,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0102_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 99,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1031_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 100,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0745_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 101,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0991_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 102,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1019_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 103,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0265_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 104,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0103_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 105,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0842_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 106,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0499_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 107,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0982_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 108,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0424_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 109,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0406_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 110,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0700_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 111,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0410_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 112,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0151_Release",
+      "partition": "train"
+    },
+    {
+      "index": 113,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0936_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 114,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0211_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 115,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1067_Release",
+      "partition": "train"
+    },
+    {
+      "index": 116,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0023_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 117,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0213_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 118,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0910_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 119,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1020_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 120,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0031_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 121,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0460_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 122,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0673_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 123,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1007_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 124,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0193_Release",
+      "partition": "train"
+    },
+    {
+      "index": 125,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0050_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 126,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0301_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 127,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0901_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 128,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0892_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 129,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0631_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 130,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0799_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 131,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0075_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 132,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1150_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 133,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0436_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 134,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0691_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 135,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0274_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 136,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0484_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 137,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1003_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 138,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0651_Release",
+      "partition": "train"
+    },
+    {
+      "index": 139,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0221_Release",
+      "partition": "train"
+    },
+    {
+      "index": 140,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0004_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 141,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0097_Release",
+      "partition": "train"
+    },
+    {
+      "index": 142,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0903_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 143,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0694_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 144,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0807_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 145,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0678_Release",
+      "partition": "train"
+    },
+    {
+      "index": 146,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0253_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 147,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0826_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 148,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0456_Release",
+      "partition": "train"
+    },
+    {
+      "index": 149,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0074_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 150,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0939_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 151,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0883_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 152,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1151_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 153,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1035_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 154,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1028_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 155,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0898_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 156,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0259_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 157,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0973_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 158,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0104_Release",
+      "partition": "train"
+    },
+    {
+      "index": 159,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0169_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 160,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0867_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 161,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0155_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 162,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0702_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 163,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0955_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 164,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0327_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 165,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0588_Release",
+      "partition": "train"
+    },
+    {
+      "index": 166,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0627_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 167,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0367_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 168,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0260_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 169,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1109_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 170,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0244_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 171,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1084_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 172,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0957_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 173,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0033_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 174,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0362_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 175,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0323_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 176,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0163_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 177,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0648_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 178,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1026_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 179,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0294_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 180,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0064_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 181,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0249_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 182,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0895_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 183,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1010_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 184,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0303_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 185,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0188_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 186,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1095_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 187,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0825_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 188,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1011_Release",
+      "partition": "train"
+    },
+    {
+      "index": 189,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0156_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 190,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0318_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 191,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0393_Release",
+      "partition": "train"
+    },
+    {
+      "index": 192,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0497_Release",
+      "partition": "train"
+    },
+    {
+      "index": 193,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0105_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 194,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0442_Release",
+      "partition": "train"
+    },
+    {
+      "index": 195,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1117_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 196,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0382_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 197,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0391_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 198,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0943_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 199,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1056_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 200,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0570_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 201,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0443_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 202,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0611_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 203,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0628_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 204,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0396_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 205,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0744_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 206,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0332_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 207,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0282_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 208,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0028_Release",
+      "partition": "train"
+    },
+    {
+      "index": 209,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0562_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 210,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0035_Release",
+      "partition": "train"
+    },
+    {
+      "index": 211,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0263_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 212,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0011_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 213,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1126_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 214,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0814_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 215,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1144_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 216,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0435_Release",
+      "partition": "train"
+    },
+    {
+      "index": 217,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0338_Release",
+      "partition": "train"
+    },
+    {
+      "index": 218,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0556_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 219,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0486_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 220,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0257_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 221,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0640_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 222,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0498_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 223,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1002_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 224,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0240_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 225,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0210_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 226,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0279_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 227,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0044_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 228,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1111_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 229,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0770_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 230,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0741_Release",
+      "partition": "train"
+    },
+    {
+      "index": 231,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0250_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 232,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0351_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 233,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0985_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 234,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0984_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 235,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0152_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 236,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0717_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 237,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0575_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 238,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0602_Release",
+      "partition": "train"
+    },
+    {
+      "index": 239,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0376_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 240,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0285_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 241,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0284_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 242,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0487_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 243,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0998_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 244,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0090_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 245,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1040_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 246,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0832_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 247,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0346_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 248,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0853_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 249,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1004_Release",
+      "partition": "train"
+    },
+    {
+      "index": 250,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0352_Release",
+      "partition": "train"
+    },
+    {
+      "index": 251,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0995_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 252,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1102_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 253,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0817_Release",
+      "partition": "train"
+    },
+    {
+      "index": 254,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0517_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 255,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0721_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 256,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0665_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 257,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0118_Release",
+      "partition": "train"
+    },
+    {
+      "index": 258,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0863_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 259,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0866_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 260,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0748_Release",
+      "partition": "train"
+    },
+    {
+      "index": 261,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0829_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 262,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0269_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 263,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0063_Release",
+      "partition": "train"
+    },
+    {
+      "index": 264,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0548_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 265,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1077_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 266,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0046_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 267,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0837_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 268,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0539_Release",
+      "partition": "train"
+    },
+    {
+      "index": 269,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0916_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 270,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0472_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 271,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0370_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 272,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0252_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 273,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0958_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 274,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0547_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 275,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0699_Release",
+      "partition": "train"
+    },
+    {
+      "index": 276,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0599_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 277,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0760_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 278,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0772_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 279,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0623_Release",
+      "partition": "train"
+    },
+    {
+      "index": 280,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0080_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 281,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0324_Release",
+      "partition": "train"
+    },
+    {
+      "index": 282,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0119_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 283,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1016_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 284,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0887_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 285,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0144_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 286,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0986_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 287,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0423_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 288,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0634_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 289,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0753_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 290,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0695_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 291,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0808_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 292,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0893_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 293,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0747_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 294,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0565_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 295,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0764_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 296,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0859_Release",
+      "partition": "train"
+    },
+    {
+      "index": 297,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0821_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 298,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0766_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 299,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0841_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 300,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0996_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 301,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0384_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 302,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0073_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 303,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0823_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 304,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0894_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 305,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0449_Release",
+      "partition": "train"
+    },
+    {
+      "index": 306,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0839_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 307,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0357_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 308,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0683_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 309,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1023_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 310,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0612_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 311,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0871_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 312,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1030_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 313,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0099_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 314,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0633_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 315,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0148_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 316,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0654_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 317,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0232_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 318,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0518_Release",
+      "partition": "train"
+    },
+    {
+      "index": 319,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1076_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 320,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1053_Release",
+      "partition": "train"
+    },
+    {
+      "index": 321,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1087_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 322,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0653_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 323,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0485_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 324,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0111_Release",
+      "partition": "train"
+    },
+    {
+      "index": 325,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1115_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 326,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0315_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 327,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0091_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 328,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0180_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 329,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0309_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 330,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0019_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 331,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0870_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 332,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0439_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 333,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0796_Release",
+      "partition": "train"
+    },
+    {
+      "index": 334,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0739_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 335,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0848_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 336,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0579_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 337,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0415_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 338,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0190_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 339,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0040_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 340,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1137_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 341,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0710_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 342,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0403_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 343,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0143_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 344,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0305_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 345,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0022_Release",
+      "partition": "train"
+    },
+    {
+      "index": 346,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0809_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 347,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0224_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 348,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0418_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 349,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0329_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 350,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0139_Release",
+      "partition": "train"
+    },
+    {
+      "index": 351,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0062_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 352,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0688_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 353,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0856_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 354,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0976_Release",
+      "partition": "train"
+    },
+    {
+      "index": 355,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0157_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 356,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0314_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 357,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0501_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 358,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0974_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 359,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0394_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 360,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1152_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 361,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1022_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 362,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1164_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 363,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0325_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 364,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1149_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 365,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0206_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 366,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0869_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 367,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0630_Release",
+      "partition": "train"
+    },
+    {
+      "index": 368,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1175_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 369,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1155_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 370,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0765_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 371,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0886_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 372,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0942_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 373,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1044_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 374,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0245_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 375,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1134_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 376,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0752_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 377,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0243_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 378,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0251_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 379,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1136_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 380,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0941_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 381,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0891_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 382,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0819_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 383,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0096_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 384,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0077_Release",
+      "partition": "train"
+    },
+    {
+      "index": 385,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0953_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 386,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0931_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 387,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0219_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 388,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0703_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 389,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0216_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 390,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1068_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 391,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1039_Release",
+      "partition": "train"
+    },
+    {
+      "index": 392,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0321_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 393,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0150_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 394,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0528_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 395,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1083_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 396,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0644_Release",
+      "partition": "train"
+    },
+    {
+      "index": 397,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0385_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 398,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0737_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 399,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1147_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 400,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1118_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 401,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0812_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 402,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0445_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 403,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0088_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 404,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0378_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 405,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0751_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 406,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1125_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 407,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0404_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 408,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0493_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 409,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0071_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 410,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1101_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 411,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0082_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 412,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0478_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 413,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0716_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 414,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1009_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 415,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0067_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 416,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1110_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 417,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0512_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 418,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0831_Release",
+      "partition": "train"
+    },
+    {
+      "index": 419,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0290_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 420,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1036_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 421,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0725_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 422,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0968_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 423,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0854_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 424,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0106_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 425,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0110_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 426,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0540_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 427,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0331_Release",
+      "partition": "train"
+    },
+    {
+      "index": 428,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0660_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 429,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0549_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 430,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0586_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 431,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0525_Release",
+      "partition": "train"
+    },
+    {
+      "index": 432,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0334_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 433,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0972_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 434,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0945_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 435,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0666_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 436,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0597_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 437,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0642_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 438,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0469_Release",
+      "partition": "train"
+    },
+    {
+      "index": 439,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0361_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 440,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0146_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 441,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0896_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 442,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0299_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 443,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0900_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 444,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0558_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 445,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0813_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 446,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0924_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 447,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0524_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 448,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0850_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 449,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0218_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 450,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0659_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 451,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0687_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 452,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0433_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 453,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0422_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 454,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1112_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 455,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1045_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 456,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0459_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 457,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1090_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 458,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0254_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 459,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0312_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 460,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0822_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 461,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0036_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 462,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0479_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 463,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0557_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 464,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0480_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 465,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1018_Release",
+      "partition": "train"
+    },
+    {
+      "index": 466,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0992_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 467,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0504_Release",
+      "partition": "train"
+    },
+    {
+      "index": 468,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0029_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 469,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0369_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 470,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0997_Release",
+      "partition": "train"
+    },
+    {
+      "index": 471,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0794_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 472,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0946_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 473,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0582_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 474,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1066_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 475,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0734_Release",
+      "partition": "train"
+    },
+    {
+      "index": 476,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0009_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 477,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0568_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 478,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0330_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 479,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0322_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 480,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1135_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 481,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1091_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 482,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0471_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 483,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0777_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 484,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0115_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 485,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0523_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 486,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0147_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 487,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0462_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 488,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0255_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 489,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0873_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 490,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0711_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 491,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0780_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 492,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0195_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 493,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0554_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 494,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0508_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 495,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0226_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 496,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0861_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 497,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0655_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 498,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0310_Release",
+      "partition": "train"
+    },
+    {
+      "index": 499,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0876_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 500,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1058_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 501,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0215_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 502,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0682_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 503,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0162_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 504,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0368_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 505,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0359_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 506,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0934_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 507,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1033_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 508,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0214_Release",
+      "partition": "train"
+    },
+    {
+      "index": 509,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0917_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 510,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1052_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 511,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0868_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 512,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1054_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 513,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0231_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 514,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0494_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 515,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0880_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 516,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0684_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 517,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0834_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 518,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0952_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 519,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0730_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 520,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0341_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 521,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0181_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 522,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0125_Release",
+      "partition": "train"
+    },
+    {
+      "index": 523,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1057_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 524,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0906_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 525,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0513_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 526,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1160_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 527,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0638_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 528,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1163_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 529,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0237_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 530,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0038_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 531,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0113_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 532,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0373_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 533,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0425_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 534,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0037_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 535,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0593_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 536,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0454_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 537,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0783_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 538,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0058_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 539,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0229_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 540,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0697_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 541,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0246_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 542,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1146_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 543,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0658_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 544,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0440_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 545,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0857_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 546,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0013_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 547,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0186_Release",
+      "partition": "train"
+    },
+    {
+      "index": 548,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0117_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 549,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0720_Release",
+      "partition": "train"
+    },
+    {
+      "index": 550,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1141_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 551,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0138_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 552,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0171_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 553,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0581_Release",
+      "partition": "train"
+    },
+    {
+      "index": 554,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0065_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 555,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0101_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 556,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0603_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 557,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1157_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 558,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0222_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 559,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0838_Release",
+      "partition": "train"
+    },
+    {
+      "index": 560,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1172_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 561,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0519_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 562,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0335_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 563,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0463_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 564,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0690_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 565,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0061_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 566,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1142_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 567,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1070_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 568,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0661_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 569,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0405_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 570,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0619_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 571,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0767_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 572,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0007_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 573,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0580_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 574,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0126_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 575,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0607_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 576,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0142_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 577,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0707_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 578,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0021_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 579,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1075_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 580,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0078_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 581,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0679_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 582,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1171_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 583,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0970_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 584,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0787_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 585,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0681_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 586,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0656_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 587,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0225_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 588,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0295_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 589,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0959_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 590,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1116_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 591,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0761_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 592,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0089_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 593,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0020_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 594,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0389_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 595,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0879_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 596,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0372_Release",
+      "partition": "train"
+    },
+    {
+      "index": 597,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0277_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 598,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0337_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 599,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0121_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 600,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0550_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 601,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0137_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 602,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0749_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 603,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0835_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 604,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0199_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 605,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0267_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 606,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0551_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 607,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0592_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 608,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0918_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 609,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0197_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 610,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0313_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 611,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1025_Release",
+      "partition": "train"
+    },
+    {
+      "index": 612,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0613_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 613,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0738_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 614,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1081_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 615,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0421_Release",
+      "partition": "train"
+    },
+    {
+      "index": 616,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0236_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 617,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1049_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 618,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0355_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 619,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0516_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 620,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0905_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 621,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0546_Release",
+      "partition": "train"
+    },
+    {
+      "index": 622,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1012_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 623,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0534_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 624,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0386_Release",
+      "partition": "train"
+    },
+    {
+      "index": 625,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0288_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 626,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0561_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 627,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0358_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 628,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0902_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 629,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1120_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 630,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0704_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 631,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0587_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 632,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0212_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 633,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0024_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 634,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0614_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 635,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0228_Release",
+      "partition": "train"
+    },
+    {
+      "index": 636,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0256_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 637,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0595_Release",
+      "partition": "train"
+    },
+    {
+      "index": 638,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0056_Release",
+      "partition": "train"
+    },
+    {
+      "index": 639,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0390_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 640,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0975_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 641,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0845_Release",
+      "partition": "train"
+    },
+    {
+      "index": 642,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0811_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 643,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1113_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 644,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0689_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 645,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0645_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 646,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0790_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 647,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0242_Release",
+      "partition": "train"
+    },
+    {
+      "index": 648,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0652_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 649,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0444_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 650,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0929_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 651,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0364_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 652,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0798_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 653,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1064_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 654,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0696_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 655,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0754_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 656,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1130_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 657,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0843_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 658,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0726_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 659,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0419_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 660,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0319_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 661,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1098_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 662,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0124_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 663,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0668_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 664,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0154_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 665,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0027_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 666,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0636_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 667,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0248_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 668,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0947_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 669,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0095_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 670,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0637_Release",
+      "partition": "train"
+    },
+    {
+      "index": 671,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0455_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 672,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0474_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 673,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1162_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 674,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0872_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 675,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0340_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 676,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0276_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 677,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0272_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 678,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0227_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 679,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0108_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 680,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0993_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 681,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0070_Release",
+      "partition": "train"
+    },
+    {
+      "index": 682,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1132_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 683,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0768_Release",
+      "partition": "train"
+    },
+    {
+      "index": 684,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0417_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 685,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0342_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 686,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1008_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 687,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0076_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 688,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0336_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 689,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0781_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 690,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0713_Release",
+      "partition": "train"
+    },
+    {
+      "index": 691,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0172_Release",
+      "partition": "train"
+    },
+    {
+      "index": 692,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0247_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 693,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0736_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 694,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0609_Release",
+      "partition": "train"
+    },
+    {
+      "index": 695,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0732_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 696,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0196_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 697,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0830_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 698,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0066_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 699,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0283_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 700,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0693_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 701,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1148_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 702,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1133_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 703,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1094_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 704,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0927_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 705,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0543_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 706,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0266_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 707,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0025_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 708,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0806_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 709,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0173_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 710,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0447_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 711,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0904_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 712,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0965_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 713,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0175_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 714,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0621_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 715,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0912_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 716,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0911_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 717,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1158_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 718,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0961_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 719,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0560_Release",
+      "partition": "train"
+    },
+    {
+      "index": 720,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0529_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 721,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0776_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 722,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1071_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 723,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1080_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 724,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0536_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 725,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0413_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 726,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0584_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 727,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0446_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 728,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0605_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 729,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0571_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 730,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0719_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 731,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1168_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 732,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0786_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 733,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0728_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 734,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0165_Release",
+      "partition": "train"
+    },
+    {
+      "index": 735,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0420_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 736,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1103_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 737,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0804_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 738,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0049_Release",
+      "partition": "train"
+    },
+    {
+      "index": 739,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0769_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 740,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0664_Release",
+      "partition": "train"
+    },
+    {
+      "index": 741,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0136_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 742,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0140_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 743,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1021_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 744,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0849_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 745,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0507_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 746,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0098_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 747,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0316_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 748,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0685_Release",
+      "partition": "train"
+    },
+    {
+      "index": 749,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0207_Release",
+      "partition": "train"
+    },
+    {
+      "index": 750,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0081_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 751,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0511_Release",
+      "partition": "train"
+    },
+    {
+      "index": 752,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0885_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 753,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0610_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 754,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1050_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 755,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0084_Release",
+      "partition": "train"
+    },
+    {
+      "index": 756,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0589_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 757,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0353_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 758,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0514_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 759,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0087_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 760,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1051_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 761,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0375_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 762,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0778_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 763,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0771_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 764,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0980_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 765,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1139_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 766,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0564_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 767,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0864_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 768,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0201_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 769,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0676_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 770,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0662_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 771,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0160_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 772,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0168_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 773,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0026_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 774,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1129_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 775,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0179_Release",
+      "partition": "train"
+    },
+    {
+      "index": 776,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0281_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 777,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0506_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 778,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0400_Release",
+      "partition": "train"
+    },
+    {
+      "index": 779,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0500_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 780,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0005_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 781,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0430_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 782,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0264_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 783,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1106_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 784,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0538_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 785,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0477_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 786,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1061_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 787,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0262_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 788,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0483_Release",
+      "partition": "train"
+    },
+    {
+      "index": 789,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0268_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 790,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0492_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 791,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0706_Release",
+      "partition": "train"
+    },
+    {
+      "index": 792,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0203_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 793,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0616_Release",
+      "partition": "train"
+    },
+    {
+      "index": 794,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0411_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 795,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0964_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 796,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0907_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 797,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0782_Release",
+      "partition": "train"
+    },
+    {
+      "index": 798,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0189_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 799,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0779_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 800,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0987_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 801,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0428_Release",
+      "partition": "train"
+    },
+    {
+      "index": 802,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0533_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 803,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0889_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 804,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0938_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 805,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0191_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 806,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0034_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 807,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1029_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 808,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1176_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 809,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0788_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 810,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0132_Release",
+      "partition": "train"
+    },
+    {
+      "index": 811,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0949_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 812,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0464_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 813,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0847_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 814,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0123_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 815,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0306_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 816,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1096_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 817,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0542_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 818,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0983_Release",
+      "partition": "train"
+    },
+    {
+      "index": 819,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0577_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 820,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1143_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 821,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0010_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 822,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0622_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 823,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0537_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 824,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0598_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 825,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0585_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 826,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0824_Release",
+      "partition": "train"
+    },
+    {
+      "index": 827,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0827_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 828,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0795_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 829,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0184_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 830,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0466_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 831,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0356_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 832,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0161_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 833,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0530_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 834,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0451_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 835,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0921_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 836,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0470_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 837,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0016_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 838,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0667_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 839,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0743_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 840,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0258_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 841,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0572_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 842,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0018_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 843,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0544_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 844,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0698_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 845,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0922_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 846,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0158_Release",
+      "partition": "train"
+    },
+    {
+      "index": 847,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0234_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 848,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0042_Release",
+      "partition": "train"
+    },
+    {
+      "index": 849,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0820_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 850,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1088_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 851,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0233_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 852,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0818_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 853,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0176_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 854,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0746_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 855,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1047_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 856,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0792_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 857,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0709_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 858,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0977_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 859,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0392_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 860,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0223_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 861,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1062_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 862,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0068_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 863,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0635_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 864,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0429_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 865,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0526_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 866,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0006_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 867,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0604_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 868,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0735_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 869,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1174_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 870,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0069_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 871,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0093_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 872,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0950_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 873,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0742_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 874,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0307_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 875,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0055_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 876,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0785_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 877,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0882_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 878,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0646_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 879,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0328_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 880,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0270_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 881,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1055_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 882,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0727_Release",
+      "partition": "train"
+    },
+    {
+      "index": 883,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0349_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 884,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0908_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 885,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0149_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 886,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0461_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 887,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0920_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 888,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0452_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 889,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0756_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 890,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0915_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 891,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0398_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 892,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0317_Release",
+      "partition": "train"
+    },
+    {
+      "index": 893,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0563_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 894,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0578_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 895,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0793_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 896,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0712_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 897,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1073_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 898,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1161_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 899,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0374_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 900,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0594_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 901,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0198_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 902,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1105_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 903,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0017_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 904,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0441_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 905,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0465_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 906,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0302_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 907,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0183_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 908,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1165_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 909,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0926_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 910,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0775_Release",
+      "partition": "train"
+    },
+    {
+      "index": 911,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0339_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 912,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0320_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 913,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0490_Release",
+      "partition": "train"
+    },
+    {
+      "index": 914,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0963_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 915,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0208_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 916,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0185_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 917,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0641_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 918,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0884_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 919,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0377_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 920,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0669_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 921,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0591_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 922,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0015_Release",
+      "partition": "train"
+    },
+    {
+      "index": 923,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1005_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 924,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0532_Release",
+      "partition": "train"
+    },
+    {
+      "index": 925,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0107_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 926,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1119_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 927,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0122_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 928,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0944_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 929,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0935_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 930,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0522_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 931,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0043_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 932,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0626_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 933,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0432_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 934,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0919_Carry",
+      "partition": "validation"
+    },
+    {
+      "index": 935,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0086_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 936,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1082_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 937,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0434_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 938,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1027_Orient",
+      "partition": "train"
+    },
+    {
+      "index": 939,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0039_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 940,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1038_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 941,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0261_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 942,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0718_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 943,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1097_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 944,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1167_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 945,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0649_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 946,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0379_Release",
+      "partition": "train"
+    },
+    {
+      "index": 947,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0438_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 948,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0045_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 949,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1063_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 950,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0363_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 951,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0502_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 952,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0450_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 953,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0275_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 954,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0133_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 955,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0182_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 956,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0852_Release",
+      "partition": "train"
+    },
+    {
+      "index": 957,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0205_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 958,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0600_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 959,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0671_Release",
+      "partition": "train"
+    },
+    {
+      "index": 960,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0925_Grasp",
+      "partition": "validation"
+    },
+    {
+      "index": 961,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0300_Shape",
+      "partition": "validation"
+    },
+    {
+      "index": 962,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0297_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 963,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0714_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 964,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0412_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 965,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0828_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 966,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T111740.h5",
+      "sample_stem": "epoch_0054_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 967,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1074_Reach",
+      "partition": "validation"
+    },
+    {
+      "index": 968,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0862_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 969,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0629_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 970,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1128_Orient2",
+      "partition": "validation"
+    },
+    {
+      "index": 971,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T121303.h5",
+      "sample_stem": "epoch_0491_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 972,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T110633.h5",
+      "sample_stem": "epoch_0617_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 973,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0343_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 974,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0383_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 975,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0797_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 976,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0235_Release",
+      "partition": "train"
+    },
+    {
+      "index": 977,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1065_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 978,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T113543.h5",
+      "sample_stem": "epoch_0789_Release",
+      "partition": "train"
+    },
+    {
+      "index": 979,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0145_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 980,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250113T120811.h5",
+      "sample_stem": "epoch_0426_Carry",
+      "partition": "train"
+    },
+    {
+      "index": 981,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115537.h5",
+      "sample_stem": "epoch_1173_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 982,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_1017_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 983,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250101T112404.h5",
+      "sample_stem": "epoch_0135_Shape",
+      "partition": "train"
+    },
+    {
+      "index": 984,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0672_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 985,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0241_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 986,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250115T111328.h5",
+      "sample_stem": "epoch_0724_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 987,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0956_Release",
+      "partition": "validation"
+    },
+    {
+      "index": 988,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111455.h5",
+      "sample_stem": "epoch_0311_Reach",
+      "partition": "train"
+    },
+    {
+      "index": 989,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250119T114045.h5",
+      "sample_stem": "epoch_0909_Orient",
+      "partition": "validation"
+    },
+    {
+      "index": 990,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T110520.h5",
+      "sample_stem": "epoch_0220_Orient2",
+      "partition": "train"
+    },
+    {
+      "index": 991,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250120T115044.h5",
+      "sample_stem": "epoch_0994_Grasp",
+      "partition": "train"
+    },
+    {
+      "index": 992,
+      "session": "sub-HumanPitt-held-in-calib_ses-19250108T111022.h5",
+      "sample_stem": "epoch_0293_Shape",
+      "partition": "validation"
+    }
+  ]
+}

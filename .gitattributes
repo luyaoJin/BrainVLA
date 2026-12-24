@@ -1,0 +1,2 @@
+# Preserve bytes for the release checksum manifest on all Git clients.
+* -text

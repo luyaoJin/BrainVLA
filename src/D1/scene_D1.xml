@@ -1,0 +1,130 @@
+<mujoco model="hand_phase_replay">
+  <compiler angle="radian" autolimits="true"/>
+  <option timestep="0.02" gravity="0 0 0"/>
+
+  <visual>
+    <headlight ambient="0.25 0.25 0.25" diffuse="0.9 0.9 0.9" specular="0.1 0.1 0.1"/>
+    <rgba haze="0.02 0.02 0.02 1"/>
+    <global offwidth="1280" offheight="720"/>
+  </visual>
+
+  <asset>
+    <texture name="wall_grid" type="2d" builtin="flat" rgb1="0.07 0.07 0.07" rgb2="0.07 0.07 0.07" width="512" height="512"/>
+    <material name="grid_mat" texture="wall_grid" texuniform="true" reflectance="0.02"/>
+    <material name="wall_mat" rgba="0.15 0.15 0.16 1"/>
+    <material name="hand_mat" rgba="0.72 0.74 0.80 1"/>
+    <material name="thumb_mat" rgba="0.68 0.70 0.76 1"/>
+    <material name="target_mat" rgba="1 1 1 1"/>
+    <material name="marker_mat" rgba="0.85 0.1 0.1 1"/>
+    <material name="board_mat" rgba="0.03 0.03 0.03 1"/>
+  </asset>
+
+  <worldbody>
+    <light pos="0.4 0.5 2.2" dir="-0.2 -0.1 -1" directional="true"/>
+    <geom name="floor" type="plane" size="2 2 0.1" rgba="0.10 0.10 0.11 1"/>
+    <geom name="left_wall" type="box" pos="-0.75 0 0.85" size="0.02 1.0 1.0" material="wall_mat"/>
+    <geom name="right_wall" type="box" pos="1.05 0 0.85" size="0.02 1.0 1.0" material="wall_mat"/>
+    <geom name="back_wall" type="box" pos="0.15 -0.60 0.85" size="0.9 0.02 1.0" material="wall_mat"/>
+
+    <body name="task_board" pos="0.0 0.10 0.95" euler="0 0 -1.6">
+      <!-- <geom type="box" size="0.34 0.02 0.42" material="board_mat"/> -->
+
+      <geom name="pickup_target_0" type="cylinder" pos="0.18 0.021 0.18" size="0.045 0.006" rgba="0.18 0.78 0.28 1"/>
+      <geom name="pickup_target_1" type="cylinder" pos="0.18 0.021 0.06" size="0.045 0.006" rgba="0.18 0.78 0.28 1"/>
+      <geom name="pickup_target_2" type="cylinder" pos="0.18 0.021 -0.06" size="0.045 0.006" rgba="0.18 0.78 0.28 1"/>
+      <geom name="pickup_target_3" type="cylinder" pos="0.18 0.021 -0.18" size="0.045 0.006" rgba="0.18 0.78 0.28 1"/>
+
+      <geom name="pickup_source_0" type="cylinder" pos="-0.18 0.060 0.18" size="0.028 0.045" rgba="0.88 0.12 0.12 1"/>
+      <geom name="pickup_source_1" type="cylinder" pos="-0.18 0.060 0.06" size="0.028 0.045" rgba="0.88 0.12 0.12 1"/>
+      <geom name="pickup_source_2" type="cylinder" pos="-0.18 0.060 -0.06" size="0.028 0.045" rgba="0.88 0.12 0.12 1"/>
+      <geom name="pickup_source_3" type="cylinder" pos="-0.18 0.060 -0.18" size="0.028 0.045" rgba="0.88 0.12 0.12 1"/>
+
+      <geom name="pickup_placed_0" type="cylinder" pos="0.18 0.060 0.18" size="0.028 0.045" rgba="0.88 0.12 0.12 0"/>
+      <geom name="pickup_placed_1" type="cylinder" pos="0.18 0.060 0.06" size="0.028 0.045" rgba="0.88 0.12 0.12 0"/>
+      <geom name="pickup_placed_2" type="cylinder" pos="0.18 0.060 -0.06" size="0.028 0.045" rgba="0.88 0.12 0.12 0"/>
+      <geom name="pickup_placed_3" type="cylinder" pos="0.18 0.060 -0.18" size="0.028 0.045" rgba="0.88 0.12 0.12 0"/>
+    </body>
+
+    <body name="active_pickup_body" mocap="true" pos="0.30 0.12 0.95">
+      <geom name="active_pickup_geom" type="cylinder" size="0.01 0.02" rgba="0.88 0.12 0.12 0" contype="0" conaffinity="0"/>
+    </body>
+
+    <body name="active_target_body" mocap="true" pos="0.30 0.12 1.01">
+      <geom name="active_target_geom" type="box" size="0.036 0.022 0.001" rgba="0.18 0.78 0.28 0" contype="0" conaffinity="0"/>
+    </body>
+
+    <body name="hand_root" pos="0.52 0.28 0.93">
+      <joint name="x_slide" type="slide" axis="1 0 0" range="-0.55 0.55"/>
+      <joint name="y_slide" type="slide" axis="0 1 0" range="-0.35 0.35"/>
+      <joint name="z_slide" type="slide" axis="0 0 1" range="-0.35 0.35"/>
+      <!-- <joint name="roll_hinge" type="hinge" axis="1 0 0" range="0.35 3.14"/> -->
+
+      <!-- <geom name="shoulder_cap" type="sphere" pos="0.42 0.10 -0.02" size="0.052" material="hand_mat"/>
+      <geom name="upper_arm_back" type="capsule" fromto="0.42 0.10 -0.02 0.24 0.06 -0.02" size="0.048" material="hand_mat"/> -->
+      <geom name="upper_arm" type="capsule" fromto="0.24 0.06 -0.02 0.06 0.02 -0.02" size="0.042" material="hand_mat"/>
+      <geom name="fore_arm" type="capsule" fromto="0.06 0.02 -0.02 -0.06 -0.02 -0.02" size="0.032" material="hand_mat"/>
+
+      <!-- Fixed elbow: tune elbow_frame pos for segment lengths and forearm_frame euler for bend angle. -->
+      <!-- <body name="elbow_frame" pos="0.06 0.02 -0.02">
+          <geom name="elbow_joint" type="sphere" size="0.034" material="hand_mat"/>
+          <geom name="elbow_brace" type="capsule" fromto="0.028 0 0 -0.028 0 0" size="0.018" material="hand_mat"/> -->
+
+      <!-- <body name="forearm_frame" euler="0 0 0.35"> -->
+          <!-- <geom name="forearm" type="capsule" fromto="0.24 0.06 -0.02 0.06 0.02 -0.02" size="0.032" material="hand_mat"/> -->
+          <!-- <geom name="forearm_cuff" type="cylinder" pos="-0.18 0 0" size="0.034 0.018" euler="0 1.5708 0" material="hand_mat"/> -->
+
+      <body name="wrist_frame" pos="-0.06 -0.02 -0.02" euler="0 0 0.35">
+          <joint name="roll_hinge" type="hinge" axis="1 0 0" range="0.35 3.14"/>
+          <!-- <geom name="wrist" type="cylinder" fromto="0 0 0 -0.03 -0.04 -0.02" size="0.014" material="hand_mat"/> -->
+
+          <body name="palm_frame" pos="-0.045 -0.01 -0.01" euler="0 0 0.2">   #1.2
+            <geom name="palm" type="box" pos="0 0 0" size="0.042 0.028 0.008" material="hand_mat"/>
+        <!-- </body> -->
+
+            <body name="thumb" pos="0 -0.02 0.002">
+              <joint name="thumb_abd" type="hinge" axis="0 -1 0" range="-3.14 3.14"/>
+              <geom type="capsule" fromto="0 0 0 -0.012 0 -0.045" size="0.008" material="thumb_mat"/>
+            </body>
+
+            <body name="finger_cluster_up" pos="-0.05 -0.010 0.00">
+              <joint name="pinch" type="hinge" axis="0 -1 0" range="0 1.1"/>
+              <geom type="capsule" fromto="0 0 0 -0.072 0 0" size="0.007" material="hand_mat"/>
+              <geom type="capsule" fromto="0 -0.012 0 -0.066 -0.012 0" size="0.0065" material="hand_mat"/>
+            </body>
+
+            <body name="finger_cluster_bottom" pos="-0.05 0.018 0.00">    #-0.05 0.018 0.00
+              <joint name="scoop" type="hinge" axis="0 -1 0" range="0 1.1"/>   #0 1.1
+              <geom type="capsule" fromto="0 0 0 -0.075 0 0" size="0.007" material="hand_mat"/>
+              <geom type="capsule" fromto="0 -0.012 0 -0.070 -0.012 0" size="0.0065" material="hand_mat"/>
+            </body>
+          </body>
+      </body>
+      <!-- </body> -->
+      <!-- </body> -->
+    </body>
+  <!-- </body> -->
+
+      <!-- <geom name="palm" type="box" pos="-0.15 -0.06 -0.02" size="0.042 0.020 0.017" material="hand_mat"/>
+
+      <body name="thumb" pos="-0.13 -0.07 -0.02">
+        <joint name="thumb_abd" type="hinge" axis="0 0 1" range="-0.45 0.45"/>
+        <geom type="capsule" fromto="0 0 0 -0.040 -0.028 -0.004" size="0.008" material="thumb_mat"/>
+      </body>
+
+      <body name="finger_cluster_top" pos="-0.18 -0.048 -0.02">
+        <joint name="pinch" type="hinge" axis="0 1 0" range="0 1.1"/>
+        <geom type="capsule" fromto="0 0 0 -0.075 0 0" size="0.007" material="hand_mat"/>
+        <geom type="capsule" fromto="0 -0.012 0 -0.070 -0.012 0" size="0.0065" material="hand_mat"/>
+      </body>
+
+      <body name="finger_cluster_bottom" pos="-0.18 -0.070 -0.03">
+        <joint name="scoop" type="hinge" axis="0 1 0" range="0 1.1"/>
+        <geom type="capsule" fromto="0 0 0 -0.072 0 0" size="0.007" material="hand_mat"/>
+        <geom type="capsule" fromto="0 -0.012 0 -0.066 -0.012 0" size="0.0065" material="hand_mat"/> -->
+      <!-- </body> -->
+    <!-- </body> -->
+
+    <camera name="front" pos="1.06 0.72 1.0" xyaxes="0.72 -1.1 0 0.05 0.02 -0.99"/>
+    <camera name="closeup" pos="0.98 0.58 1.08" xyaxes="0.64 -0.77 0 0.24 0.16 -0.96"/>
+  </worldbody>
+</mujoco>
