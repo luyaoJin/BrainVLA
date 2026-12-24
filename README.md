@@ -1,6 +1,6 @@
 # BrainVLA
 
-**Brain-conditioned Action Policies for Neural Motor Decoding [ICLR2027](https://arxiv.org/abs/2609.34561)**
+**Brain-conditioned Action Policies for Neural Motor Decoding [ICLR2027](https://openreview.net/forum?id=2rS4h4KlVA&noteId=7cyu4fNVXf)**
 
 Paper link: https://arxiv.org/abs/2609.34561
 
